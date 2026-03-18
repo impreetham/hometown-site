@@ -9,7 +9,7 @@ DARK BLUE: #1D3557
 */
 
 body {
-    display: flex;
+    display: flexbox;
     justify-content: start;
     align-items: center;
 }
